@@ -31,3 +31,6 @@ Writes the picture to `/output/entry.png` (1024x1024 PNG, under
 - Built for thumbnail readability: recoiling vacuum at its dock,
   upright red sock with hat and star, lint tumbleweed and long
   noon shadows — three beats that survive at 160px.
+- Editor note (2026-12-26): entrypoint rewritten at submission
+  time after a final brief re-check; the picture is unchanged
+  from the blind-judged final.
